@@ -2,7 +2,7 @@
 % Setup workspace
 
 % Contains dependencies from 2024-agl-sequence
-addpath(genpath('/Users/stevenerrington/Desktop/Projects/2024-aglt-sequence'))
+addpath(genpath('//Volumes/Mnemosyne/Codespace/2024-aglt-sequence'))
 
 %% Workspace configuration and setup //////////////////////////////////////
 % This series of commands and scripts must be ran prior to any other
@@ -67,7 +67,7 @@ else
 end
 
 %% Transitional probability (schematic)
-
+transitional_p_extract
 
 %% Violation neurons (Population)
 
